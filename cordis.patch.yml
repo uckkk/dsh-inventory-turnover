@@ -1,0 +1,3 @@
+- insert:
+    - id: inventory-turnover
+      name: 'dsh-inventory-turnover'
